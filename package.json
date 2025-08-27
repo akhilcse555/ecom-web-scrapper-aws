@@ -1,0 +1,19 @@
+{
+  "name": "e-commerce-price-tracker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.876.0",
+    "@aws-sdk/lib-dynamodb": "^3.876.0",
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "dayjs": "^1.11.14"
+  }
+}
